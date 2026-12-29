@@ -1,0 +1,6 @@
+*.exe
+*.msi
+*.zip
+Thumbs.db
+Desktop.ini
+.DS_Store

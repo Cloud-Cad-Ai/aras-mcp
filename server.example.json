@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cloudcadai/aras",
+  "title": "Aras Innovator",
+  "description": "Local Aras Innovator MCP server for Cursor, Claude, and Codex.",
+  "repository": {
+    "url": "https://github.com/Cloud-Cad-Ai/aras-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": []
+}

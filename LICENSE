@@ -1,0 +1,18 @@
+Cloud CAD AI MCP for Aras Innovator – Distribution License
+
+Copyright (c) 2024-2026 Arindam Bhowmik, trading as Cloud CAD AI (cloudcadai.com). All rights reserved.
+
+This repository distributes Cloud CAD AI MCP for Aras Innovator (the "Software"). It is a public distribution repository. The server source code is not published here, and this license is not an open-source license.
+
+1. Permitted use
+   a. You may download the official GitHub Release of this repository and install and run it on computers you own or control.
+   b. You may copy the skill files under skills/ into the skill folders of Claude, Codex, Cursor or other compatible AI clients, solely for use with the installed Software.
+   c. You must hold any separate licenses required for Aras Innovator and your AI client or provider.
+
+2. Trial and subscription
+   Eligible users may start a free trial without a payment card. Continued use after the trial requires an active paid subscription. Unless your purchase terms state otherwise, one seat covers one Windows account on one PC.
+
+3. Restrictions
+   You may not sell, sublicense, rent, redistribute or publicly host the Software or its installer, reverse engineer it except where applicable law expressly permits it, or bypass licensing checks.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.

@@ -1,0 +1,20 @@
+{
+  "name": "aras-mcp",
+  "description": "Companion skill for the Aras MCP server by Cloud CAD AI.",
+  "owner": {
+    "name": "Cloud CAD AI",
+    "url": "https://cloudcadai.com/"
+  },
+  "plugins": [
+    {
+      "name": "aras-mcp-skills",
+      "description": "Companion skill for the Aras MCP server (Cloud CAD AI).",
+      "version": "0.1.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/aras-solidworks-workspace"
+      ]
+    }
+  ]
+}
